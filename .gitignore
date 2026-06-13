@@ -1,0 +1,34 @@
+# macOS hidden files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Hackintosh & OpenCore specific
+com.apple.recovery.boot/
+*.txt
+*.log
+nvram.plist
+panic*.txt
+opencore-*.txt
+SysReport/
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Downloaded tools or zip files
+*.zip
+*.dmg
+*.chunklist
+macrecovery.py
+
+# Ventura panic/triage logs specific to this folder
+PanicLogs_NonMonotonicTime/
